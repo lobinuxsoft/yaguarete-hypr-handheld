@@ -1,0 +1,10 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 28,
+  "modules-left": ["clock"],
+  "modules-center": ["workspaces"],
+  "modules-right": ["cpu", "memory", "battery", "pulseaudio", "network"],
+  "clock": { "format": "{:%H:%M}" },
+  "pulseaudio": { "format": "{volume}%", "format-muted": "muted" }
+}
